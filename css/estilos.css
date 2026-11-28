@@ -6,15 +6,15 @@ body {
     background-color: rgb(65, 57, 57);
 }
 
-.encabezadoPrincipal {
-    background-color: brown;
+.encabezado {
+    background-color: rgb(236, 14, 14);
     padding: 3%;
     display: flex;
     align-items: center;
     justify-content: center;
 }
 
-.cajaPrincipal {
+.caja {
     margin: 5%;
     padding: 12%;
     display: flex;
@@ -22,3 +22,26 @@ body {
     justify-content: center;
     background-color: rgb(81, 133, 133);
 }
+
+.columna {
+    display: flex;
+    width: 48%;
+    padding: 15px;
+    vertical-align: top;
+    align-items: center;
+    justify-content: center;
+    background-color: brown;
+}
+
+.dc2 {
+    display: flex;
+    margin-left: auto;
+    width: 25%;
+    height: 76vh;
+}
+
+de2 {
+    display: flex;
+    height: 20vh;
+}
+
