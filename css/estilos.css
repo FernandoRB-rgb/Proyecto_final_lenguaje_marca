@@ -15,7 +15,7 @@ body {
 }
 
 .caja {
-    margin: 5%;
+    margin: 3%;
     padding: 17%;
     display: flex;
     align-items: center;
@@ -25,23 +25,47 @@ body {
 
 .columna {
     display: flex;
-    width: 48%;
+    width: 42%;
     padding: 15px;
     vertical-align: top;
     align-items: center;
     justify-content: center;
     background-color: brown;
-}
-
-.dc2 {
     display: flex;
     margin-left: auto;
     width: 25%;
     height: 76vh;
 }
 
-de2 {
-    display: flex;
-    height: 20vh;
+
+.secundaria {
+    padding: 5%;
+    width: 65%;
+    margin-top: -34%;
+    height: 550px;
+    box-sizing: border-box;
 }
 
+.ed {
+    background-color: rgb(228, 43, 43);
+}
+
+.cold {
+    background-color: darkred;
+}
+
+.cd {
+    background-color: red;
+}
+
+.ej {
+    background-color: rgb(155, 106, 201);
+}
+
+.colj {
+    background-color: blueviolet;
+}
+
+.cj {
+    background-color: purple;
+}
