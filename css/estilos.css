@@ -18,7 +18,7 @@ body {
 
 .encabezado {
     background-color: rgb(236, 14, 14);
-    padding: 3%;
+    padding: 1%;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -34,6 +34,16 @@ body {
     height: 5vh;
 }
 
+.caja a {
+    margin: 0 15px;
+}
+
+.caja p {
+    margin: 0 15px;
+}
+
+
+
 .columna {
     display: flex;
     width: 22%;
@@ -41,14 +51,14 @@ body {
     align-items: center;
     justify-content: center;
     background-color: brown;
-    min-height: 74vh;
+    min-height: 86vh;
     margin-left: auto;
 }
 
 .secundaria {
     padding: 5%;
     width: 65%;
-    margin-top: -32%;
+    margin-top: -38%;
     height: 500px;
 }
 
@@ -108,6 +118,18 @@ body {
 
 .ci {
     background-color: orangered;
+}
+
+.et {
+    background-color: rgb(90, 59, 59);
+}
+
+.colt {
+    background-color: rgb(75, 57, 35);
+}
+
+.ct {
+    background-color: rgb(10, 65, 27);
 }
 
 .formulario {
