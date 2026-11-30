@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valoracion</title>
+
+    <link rel="icon" sizes="64x64" href="./img/Logo.png">
+
+    <link rel="stylesheet" href="./css/estilos.css">
+</head>
+
+<body>
+
+    <div class="volver">
+        <a href="./Pagina_principal.html">Volver al Inicio</a>
+    </div>
+
+    <div class="titulo">
+        <h1>RESEÑA</h1>
+        <hr>
+    </div>
+
+    <div class="introduccion">
+        <p>
+            En este apartado buscamos que nos evalues, es decir,
+            queremos que nos califiqueis segun vuestra experiencia
+            en nuestra pagina. Ademas queremos que si encontrais
+            algun tipo de fallo lo pongais en esta seccion.
+        </p>
+    </div>
+
+    <div class="formulario">
+
+        <form action="/Pagina_principal.html">
+
+            <div class="datos">
+                <fieldset>
+                    <legend>Datos personales</legend>
+
+                    <label>
+                        Introduce tu correo:
+                        <input type="email" placeholder="ejemplo@gmail.com">
+                    </label>
+                    <br><br>
+
+                    <label>
+                        Nombre de usuario:
+                        <input type="text">
+                    </label>
+                    <br><br>
+
+                    <label>
+                        Contraseña:
+                        <input type="password">
+                    </label>
+                </fieldset>
+            </div>
+
+            <br>
+
+            <div class="valoracion">
+                <fieldset>
+                    <legend>Valoracion</legend>
+
+                    <label>
+                        Valoracion general:
+                        <input type="radio" name="Valor"> 1
+                        <input type="radio" name="Valor"> 2
+                        <input type="radio" name="Valor"> 3
+                        <input type="radio" name="Valor"> 4
+                        <input type="radio" name="Valor"> 5
+                    </label>
+
+                    <br><br>
+
+                    <label>
+                        Selecciona la seccion a valorar:
+
+                        <select>
+                            <option>Serie</option>
+                            <option value="1">Daredevil</option>
+                            <option value="2">Jessica Jones</option>
+                            <option value="3">Iron fist</option>
+                            <option value="4">The Punsiher</option>
+                        </select>
+                    </label>
+
+                    <br><br>
+
+                    <label>
+                        <textarea cols="100" rows="10" placeholder="Ponga aqui el fallo que quiera reportar"></textarea>
+                    </label>
+
+                </fieldset>
+            </div>
+
+            <br>
+
+            <div class="condiciones">
+                <label>
+                    <input type="checkbox">
+                    Aceptas las Condiciones de uso y la Politica de privacidad de CornerFutbol.
+                </label>
+
+                <br><br>
+
+                <label>
+                    <input type="checkbox">
+                    Aceptas que CornerFutbol te envie comunicaciones, incluso por via electrónica.
+                </label>
+            </div>
+
+            <br>
+
+            <div class="botones">
+                <input type="reset" value="Borrar datos">
+                <input type="submit" value="Enviar formulario">
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

@@ -3,7 +3,7 @@ body {
     height: 100%;
     margin: 0;
     padding: 0;
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(212, 110, 110);
 }
 
 .encabezado {
@@ -48,6 +48,72 @@ body {
     text-align: center;
     background-color: crimson;
 }
+
+
+.formulario {
+    background-color: lightblue;
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+}
+
+.datos {
+    background-color: lightcyan;
+    padding: 10px;
+}
+
+.valoracion {
+    background-color: lightcyan;
+    padding: 10px;
+}
+
+legend {
+    color: darkblue;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+fieldset {
+    border: 2px solid blue;
+    padding: 15px;
+}
+
+.introduccion {
+    text-align: center;
+    margin: 20px;
+}
+
+.volver {
+    text-align: right;
+    padding: 15px;
+}
+
+.volver a {
+    color: black;
+    text-decoration: none;
+}
+
+.titulo {
+    text-align: center;
+}
+
+.titulo hr {
+    border: 2px solid blue;
+}
+
+.condiciones {
+    padding: 10px;
+}
+
+.botones {
+    text-align: center;
+    padding: 10px;
+}
+
+textarea {
+    width: 90%;
+}
+
 
 
 
