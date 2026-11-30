@@ -3,7 +3,7 @@ body {
     height: 100%;
     margin: 0;
     padding: 0;
-    background-color: rgb(65, 57, 57);
+    background-color: rgb(255, 255, 255);
 }
 
 .encabezado {
@@ -21,6 +21,10 @@ body {
     align-items: center;
     justify-content: center;
     background-color: rgb(81, 133, 133);
+    height: 5vh;
+
+
+
 }
 
 .columna {
@@ -33,16 +37,26 @@ body {
     background-color: brown;
     display: flex;
     margin-left: auto;
-    width: 25%;
-    height: 76vh;
+    width: 22%;
+    height: 65vh;
 }
+
+.pie {
+    padding: 15px;
+    border: 3px solid #555555;
+    margin-top: 10px;
+    text-align: center;
+    background-color: crimson;
+}
+
+
 
 
 .secundaria {
     padding: 5%;
     width: 65%;
-    margin-top: -34%;
-    height: 550px;
+    margin-top: -32%;
+    height: 500px;
     box-sizing: border-box;
 }
 
