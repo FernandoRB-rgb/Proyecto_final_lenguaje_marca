@@ -80,7 +80,7 @@ a:hover {
 
 /* ESTRUCTURA Y DISTRIBUCIÓN */
 
-.contenedor {
+.contenedor{
     display: flex;
     justify-content: center;
     gap: 10px;
@@ -402,3 +402,38 @@ textarea {
     margin-left: 30px;
     color: #FFFFFF;
 }
+
+/* APARTADOS DE ACERCA DE */
+
+.cac {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.acerca-objetivo {
+    background-color: #1F3A93;
+    width: 90%;
+    padding: 35px;
+    margin: 1%;
+    border-radius: 8px;
+    height: 30vh;
+}
+
+.acerca-personajes {
+    background-color: #518CCA;
+    width: 90%;
+    padding: 35px;
+    margin: 1%;
+    border-radius: 8px;
+    height: 30vh;
+}
+
+.ad {
+    background-color: #31352b;
+    padding: 10px;
+    margin: 0;
+}
+
+
