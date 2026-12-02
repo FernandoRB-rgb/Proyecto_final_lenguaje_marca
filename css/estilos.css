@@ -8,7 +8,7 @@
 
 body {
     width: 100%;
-    min-height: 100vh;
+    height: 100vh;
     margin: 0;
     padding-top: 0;
     padding-right: 0;
@@ -23,7 +23,7 @@ body {
 /* ENLACES GENERALES */
 
 a {
-    color: #F0AB00;
+    color: #000000;
 }
 
 a:hover {
@@ -94,7 +94,7 @@ a:hover {
     justify-content: center;
     background-color: #518CCA;
     color: #0B1F4D;
-    min-height: 86vh;
+    height: 87vh;
     margin-left: auto;
     border-radius: 8px;
 }
@@ -112,9 +112,9 @@ a:hover {
 
 .secundaria {
     padding: 5%;
-    width: 65%;
-    margin-top: -38%;
-    height: 500px;
+    width: 68%;
+    margin-top: -37%;
+    height: 600px;
     border-radius: 8px;
 }
 
